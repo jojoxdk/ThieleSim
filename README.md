@@ -46,7 +46,7 @@ Extract the Windows archive and open `ThieleSim.exe`. Press **F4** to choose a d
 
 ## Running and building
 
-Use Windows x64 and a Vulkan-capable graphics driver. The test machine used an RTX 5070 Ti. Full 3D can run slower than real time. Open **Replay â†’ Bake fresh** for a take at normal playback speed.
+Use Windows x64 and a Vulkan-capable graphics driver. The test machine used an RTX 5070 Ti. Full 3D can run slower than real time. Open **Replay** and choose **Bake fresh** for a take at normal playback speed.
 
 Build from the repository root with Python 3.12 and PowerShell.
 
@@ -61,6 +61,6 @@ See the [workbench guide](docs/workbench.md) for controls, testing and MCP setup
 
 ---
 
-I set most of the creative and technical direction for ThieleSim. OpenAI Codex handled all of the programming and implementation.
+I set most of the creative and technical direction for ThieleSim. OpenAI Codex (6.3 Astra) handled all of the programming and implementation.
 
 *ThieleSim is a love letter to Garret Claridge.*
