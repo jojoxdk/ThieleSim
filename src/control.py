@@ -254,7 +254,7 @@ def serve(app,reader,writer):
    if method=='initialize':
     version=params.get('protocolVersion')
     if version not in ('2024-11-05','2025-03-26','2025-06-18','2025-11-25'):version='2025-11-25'
-    result=dict(protocolVersion=version,capabilities=dict(tools={}),serverInfo=dict(name='ThieleSim',version='29.6.0'))
+    result=dict(protocolVersion=version,capabilities=dict(tools={}),serverInfo=dict(name='ThieleSim',version='1.0.0'))
    elif method=='ping':result={}
    elif method=='tools/list':result=dict(tools=[v[0] for v in tools.values()])
    elif method=='tools/call':

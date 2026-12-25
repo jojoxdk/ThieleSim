@@ -35,7 +35,7 @@ if test:
  from rendercanvas.offscreen import RenderCanvas
 else:
  from rendercanvas.glfw import RenderCanvas,loop
-canvas=RenderCanvas(size=(1920,1080),title='ThieleSim 29.6.0   -   Speaker workbench',update_mode='continuous',max_fps=60)
+canvas=RenderCanvas(size=(1920,1080),title='ThieleSim v1   -   Speaker workbench',update_mode='continuous',max_fps=60)
 ctx=canvas.get_wgpu_context()
 fmt=ctx.get_preferred_format(adapter);ctx.configure(device=dev,format=fmt)
 def ui_scale(w,h):

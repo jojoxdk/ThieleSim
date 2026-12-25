@@ -1,5 +1,8 @@
 <p align="center"><img width="420" src="docs/images/thielesim.png" alt="ThieleSim"></p>
 
+<h2 align="center"><a href="https://github.com/jojoxdk/ThieleSim/releases/download/v1/ThieleSim-v1-Windows-x64.zip">Download ThieleSim v1 for Windows x64</a></h2>
+<p align="center">Extract the ZIP and open <code>ThieleSim.exe</code>.</p>
+
 <p align="center"><a href="docs/images/workbench.jpg"><img src="docs/images/workbench.jpg" width="100%" alt="Receiver workbench with the W3 and two passive radiators"></a></p>
 
 It’s a speaker destruction sandbox that doesn’t take itself too seriously. Crank the amp until the voice coil unwinds, rip a driver out of its cabinet, or put a baseball through a woofer. Hit **Repair** and do it all again.
