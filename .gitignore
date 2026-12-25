@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+src/*.bin
+src/Designs/
+src/Captures/
+src/box-test.txt
+src/speed.txt
+src/window-test.txt
+/*.png
+/*.mp4
+tests/Designs/
+tests/Captures/
+*.tmp
