@@ -64,3 +64,5 @@ See the [workbench guide](docs/workbench.md) for controls, testing and MCP setup
 I set most of the creative and technical direction for ThieleSim. OpenAI Codex (6.3 Astra) handled all of the programming and implementation.
 
 *ThieleSim is a love letter to Garret Claridge.*
+
+[Buy me a coffee](https://buymeacoffee.com/jojoxdk)
