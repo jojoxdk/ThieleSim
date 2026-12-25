@@ -1,5 +1,7 @@
 <p align="center"><img width="420" src="docs/images/thielesim.png" alt="ThieleSim"></p>
 
+<p align="center"><a href="docs/images/workbench.jpg"><img src="docs/images/workbench.jpg" width="100%" alt="Receiver workbench with the W3 and two passive radiators"></a></p>
+
 It’s a speaker destruction sandbox that doesn’t take itself too seriously. Crank the amp until the voice coil unwinds, rip a driver out of its cabinet, or put a baseball through a woofer. Hit **Repair** and do it all again.
 
 <p align="center"><a href="docs/images/through-cabinet.jpg"><img src="docs/images/through-cabinet.jpg" width="100%" alt="Baseball exiting the splintered cabinet behind the passive radiator"></a></p>
@@ -29,8 +31,6 @@ It’s a speaker destruction sandbox that doesn’t take itself too seriously. C
 <p align="center"><a href="docs/images/twin-impact.jpg"><img src="docs/images/twin-impact.jpg" width="49%" alt="Baseball lodged in the side woofer"></a> <a href="docs/images/combo-impact.jpg"><img src="docs/images/combo-impact.jpg" width="49%" alt="Baseball tearing the guitar combo grille"></a></p>
 
 You can also get some useful work done. Enter Thiele–Small parameters, compare box volumes and port tuning, or bake a virtual microphone recording for playback. Treat the results as estimates and check them against measurements before you build.
-
-<p align="center"><a href="docs/images/workbench.jpg"><img src="docs/images/workbench.jpg" width="100%" alt="Receiver workbench with the W3 and two passive radiators"></a></p>
 
 <p align="center"><a href="docs/images/spiral.jpg"><img src="docs/images/spiral.jpg" width="49%" alt="Spiral transmission line"></a> <a href="docs/images/opposed.jpg"><img src="docs/images/opposed.jpg" width="49%" alt="Twin active speaker"></a></p>
 
